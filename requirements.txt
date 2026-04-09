@@ -1,0 +1,16 @@
+pandas
+pyarrow
+fastparquet
+prophet
+scikit-learn
+mlflow
+matplotlib
+seaborn
+evidently
+scipy
+requests
+fastapi
+uvicorn
+streamlit
+plotly
+altair

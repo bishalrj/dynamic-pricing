@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.pkl
+*.log
+.env
+
+mlruns/
+output/
+
+venv/
+.venv/
+
+.DS_Store
